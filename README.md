@@ -25,13 +25,6 @@ I specialize in building enterprise-grade applications using React.js, Node.js, 
 | Architecture | Microservices, REST APIs, Event-driven systems |
 | Testing | Jest, React Testing Library, Supertest |
 
-### Professional Experience
-
-| Period | Role | Company |
-|---|---|---|
-| 2023 – Present | Senior Full Stack Developer | Company A |
-| 2020 – 2023 | Full Stack Developer | Company B |
-| 2017 – 2020 | Software Developer | Company C |
 
 ### Featured Projects
 
